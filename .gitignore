@@ -1,0 +1,59 @@
+# =========================
+# 🔥 Build folders (CRITICAL)
+# =========================
+Builds/
+build/
+*/build/
+
+# =========================
+# 🎧 JUCE / plugin binaries
+# =========================
+*.app
+*.component
+*.vst3
+*.vst
+*.au
+*.a
+*.lib
+*.dll
+*.dylib
+
+# =========================
+# 🛠️ Compiled / temp files
+# =========================
+*.o
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.log
+*.tmp
+
+# =========================
+# 🍏 macOS junk
+# =========================
+.DS_Store
+._*
+
+# =========================
+# 🧠 IDE files
+# =========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.ncb
+
+# =========================
+# 🧱 CMake (if used)
+# =========================
+cmake-build*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+
+# =========================
+# 📦 Misc
+# =========================
+*.zip
+*.tar.gz
